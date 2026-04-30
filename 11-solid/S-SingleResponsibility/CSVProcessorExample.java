@@ -9,6 +9,7 @@
  * - Salva no banco de dados
  * - Gera relatórios
  * - Envia notificações
+ * - E assim por diante...
  */
 
 import java.io.*;
